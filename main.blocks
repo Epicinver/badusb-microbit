@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_show_leds" id="/Y+]o:_32MKMTBF%4DFq" disabled-reasons="pxt_automatic_disabled" x="506" y="-253"><field name="LEDS">`
+        # # # . . 
+        # . . # . 
+        # # # # . 
+        # . . # . 
+        # # # # .
+        `</field><next><block type="device_show_leds" id="63]:q[eq|o|4x=fkSY_s" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        . # # # .
+        `</field></block></next></block><block type="device_show_leds" id="TlrqA.lFV?*;7:5e$px5" disabled-reasons="pxt_automatic_disabled" x="693" y="-249"><field name="LEDS">`
+        . . # . . 
+        . # # # . 
+        . # # # . 
+        . # . # . 
+        . # . # .
+        `</field><next><block type="device_show_leds" id="buX_SDE+Hq_oS3n-{AX*" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        . # # # # 
+        . # . . . 
+        . . # # . 
+        . . . . # 
+        . # # # .
+        `</field></block></next></block><block type="device_show_leds" id="E?]+(23skrsJ=XyjTT}^" disabled-reasons="pxt_automatic_disabled" x="877" y="-245"><field name="LEDS">`
+        . # # . . 
+        . # . # . 
+        . # . # . 
+        . # . # . 
+        . # # . .
+        `</field><next><block type="device_show_leds" id="^4QLm|eMqEhCZ}RS{$4b" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        # # # . . 
+        # . . # . 
+        # # # # . 
+        # . . # . 
+        # # # # .
+        `</field></block></next></block><block type="device_forever" id="q4n49B4;*f:y%3V2k[0v" x="108" y="-134"><statement name="HANDLER"><block type="keyboard service" id="GATfXiyAni3#~K%rMXGY"></block></statement></block><block type="device_button_event" id="`g`!B1`m?:B6XGH]KBt!" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="send string" id=")?Og!NkP$Qh@Ek!uH-s_"><value name="keys"><shadow type="text" id="}%}Z/9k.)$qDpRM-v3l;"><field name="TEXT"></field></shadow><block type="text_join" id="/bu(ta}]M3e/Se4uMJlH"><mutation items="2"></mutation><value name="ADD0"><shadow type="text" id="ypmQ=BK[6M[nR5W!Xuzh" disabled-reasons="pxt_automatic_disabled"><field name="TEXT">Hello</field></shadow><block type="modifiers" id="S,/G|@%=5?v83b`D+*4{"><field name="key">keyboard._Modifier.windows</field></block></value><value name="ADD1"><shadow type="text" id="!mY1y:uQ%mY;=I8c)~zP"><field name="TEXT">r</field></shadow></value></block></value><next><block type="device_pause" id="#p_5nI29C;$1~*dr~Wnq"><value name="pause"><shadow type="timePicker" id="__T?9.@Y1Ev!XnyP,qz]"><field name="ms">100</field></shadow></value><next><block type="send string" id="d^(j(dx0fMYC%`|1p)et"><value name="keys"><shadow type="text" id="t]q=A@%-;F{!*~|_A[oz"><field name="TEXT">shutdown /s /t 0</field></shadow></value><next><block type="send string" id="_iv0LARb5!0GEVm^-`bd"><value name="keys"><shadow type="text" id="!nKY;{raN+|pFftO/~]8"><field name="TEXT"></field></shadow><block type="key_conv" id="*lQ0^|MCrGL5FU;Co5Yl"><field name="key">keyboard._Key.enter</field></block></value></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="6,nrt~`U~7J$i+*_}cS]" x="16" y="273"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="send string" id="=L_#{*t3[qIKBt1uEHgU"><value name="keys"><shadow type="text" id="v[4dDG3|tewAC%;zxEM/"><field name="TEXT"></field></shadow><block type="text_join" id="Uq)oGV/xyTpN7$KD7~Q,"><mutation items="2"></mutation><value name="ADD0"><shadow type="text" id="hjzZB{TFdF;9Akliv]7X" disabled-reasons="pxt_automatic_disabled"><field name="TEXT">Hello</field></shadow><block type="modifiers" id="8pkzfyJD{]U**)|#loU*"><field name="key">keyboard._Modifier.windows</field></block></value><value name="ADD1"><shadow type="text" id="Y?=y=_##B!;:?C?:eSY8"><field name="TEXT">r</field></shadow></value></block></value><next><block type="device_pause" id="x?@zCYd@r)DRe`tR4@zN"><value name="pause"><shadow type="timePicker" id="*5RZDWYkJC@0Bx=7;-]b"><field name="ms">100</field></shadow></value><next><block type="send string" id="C-pzHI[3(/$eE,yr@9Ld"><value name="keys"><shadow type="text" id="anM.Hl[_2{euc(8QY|pj"><field name="TEXT">shutdown /s /t 0</field></shadow></value><next><block type="send string" id="t?ct1e^7H.R#2a97E9t("><value name="keys"><shadow type="text" id="X15rfFZZvgUNqHSEl,al"><field name="TEXT"></field></shadow><block type="key_conv" id="vgzEZS0p^68U[alFo}/{"><field name="key">keyboard._Key.enter</field></block></value></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="^A~$5V~$C(XsI4D^/q/+" x="528" y="300"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="send string" id="#wkCb8XQAax$3cTQxJM$"><value name="keys"><shadow type="text" id="Kvamrtn/hM;h]x|9[m80"><field name="TEXT"></field></shadow><block type="text_join" id="b-*)Z6,O`UaibbLjI?j["><mutation items="2"></mutation><value name="ADD0"><shadow type="text" id="/FlD7q_s*DezrtmZR8h1" disabled-reasons="pxt_automatic_disabled"><field name="TEXT">Hello</field></shadow><block type="modifiers" id="]_p(Kv7GdF]+HHO+%^Tt"><field name="key">keyboard._Modifier.windows</field></block></value><value name="ADD1"><shadow type="text" id="!=)d8d5+?go+.%!B]x)7"><field name="TEXT">r</field></shadow></value></block></value><next><block type="device_pause" id=")xqA8Fd~o(BLRjJm./1u"><value name="pause"><shadow type="timePicker" id="]$P^e_D)VS.cl=B0%~*d"><field name="ms">100</field></shadow></value><next><block type="send string" id="xINsZo0ztcN1.~yl20]t"><value name="keys"><shadow type="text" id="%df4zrW5X;305a3lv_+]"><field name="TEXT">shutdown /s /t 0</field></shadow></value><next><block type="send string" id="(%R{Vpjbv^D~1{I*vOZW"><value name="keys"><shadow type="text" id="EMT{bm2wi1ZP{u0KIg~o"><field name="TEXT"></field></shadow><block type="key_conv" id="TsCU2uZI$0Gc}[P#Kn#e"><field name="key">keyboard._Key.enter</field></block></value></block></next></block></next></block></next></block></statement></block></xml>
